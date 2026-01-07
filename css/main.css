@@ -1,0 +1,59 @@
+@font-face {
+	font-display: swap;
+	font-family: 'Kumbh Sans';
+	font-style: normal;
+	font-weight: 400;
+	src: url('../fonts/kumbh-sans-v26-latin-regular.woff2') format('woff2');
+}
+@font-face {
+	font-display: swap;
+	font-family: 'Kumbh Sans';
+	font-style: normal;
+	font-weight: 500;
+	src: url('../fonts/kumbh-sans-v26-latin-500.woff2') format('woff2');
+}
+@font-face {
+	font-display: swap;
+	font-family: 'Kumbh Sans';
+	font-style: normal;
+	font-weight: 600;
+	src: url('../fonts/kumbh-sans-v26-latin-600.woff2') format('woff2');
+}
+@font-face {
+	font-display: swap;
+	font-family: 'Kumbh Sans';
+	font-style: normal;
+	font-weight: 700;
+	src: url('../fonts/kumbh-sans-v26-latin-700.woff2') format('woff2');
+}
+.containers {
+	max-width: 1250px;
+	margin: 0 auto;
+	padding: 0 20px;
+}
+.index__body {
+	height: 100vh;
+	margin: 0;
+	background-color: #fcfafa;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	height: 100vh;
+}
+.no-list {
+	position: relative;
+}
+.support {
+	position: absolute;
+	bottom: 20px;
+	right: 20px;
+}
+.support-admin-wrap {
+	position: relative;
+}
+.support-admin {
+	position: absolute;
+	bottom: 120px;
+	right: 20px;
+}

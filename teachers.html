@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link rel="stylesheet" href="./css/main.css" />
+		<title>Teachers</title>
+		<style type="text/tailwindcss"></style>
+	</head>
+	<body>
+		<div class="flex justify-between">
+			<div class="w-[21%] bg-[#152259] h-[1000px]">
+				<div class="text-center pt-[26px] mb-[12px] relative">
+					<input type="file" id="fileInput" class="hidden" />
+					<label for="fileInput" class="cursor-pointer">
+						<img
+							id="profileImage"
+							class="mx-auto rounded-full border-2 border-white shadow-md hover:opacity-80 transition"
+							src="./images/profile-logo.png"
+							alt="Profile image"
+							width="65"
+							height="65"
+						/>
+					</label>
+				</div>
+				<button
+					class="logined-user mx-auto block py-[12px] font-semibold font-[Kumbh Sans] text-[16px] text-white cursor-pointer px-[30px] mb-[27px]"
+				>
+					Udemy Inter. school
+				</button>
+				<hr class="border-[0.5px] border-[#BDBDBD]" />
+				<ul class="pt-[16px] px-[46px] flex flex-col gap-[8px]">
+					<li class="flex items-center gap-[16px] py-[12px] pl-[16px]">
+						<img src="./images/home-2.png" alt="Dashboard image" />
+						<a
+							href="./admin.html"
+							class="text-white font-semibold font-[Kumbh Sans] text-[14px]"
+							>Dashboard</a
+						>
+					</li>
+					<li
+						class="flex items-center gap-[16px] bg-[#509CDB] py-[12px] pl-[16px] rounded-[4px]"
+					>
+						<img src="./images/home-2.png" alt="Dashboard image" />
+						<a
+							href="#"
+							class="text-white font-semibold font-[Kumbh Sans] text-[14px]"
+							>Teachers</a
+						>
+					</li>
+					<li class="flex items-center gap-[16px] py-[12px] pl-[16px]">
+						<img src="./images/teacher.png" alt="Teachers image" />
+						<a
+							href="#"
+							class="text-white font-semibold font-[Kumbh Sans] text-[14px]"
+							>Students</a
+						>
+					</li>
+					<li class="flex items-center gap-[16px] py-[12px] pl-[16px]">
+						<img src="./images/bank.png" alt="Bank image" />
+						<a
+							href="#"
+							class="text-white font-semibold font-[Kumbh Sans] text-[14px]"
+							>Billing</a
+						>
+					</li>
+					<li class="flex items-center gap-[16px] py-[12px] pl-[16px]">
+						<img src="./images/setting-2.png" alt="Settings image" />
+						<a
+							href="#"
+							class="text-white font-semibold font-[Kumbh Sans] text-[14px]"
+							>Settings and profile</a
+						>
+					</li>
+					<li class="flex items-center gap-[16px] py-[12px] pl-[16px]">
+						<img src="./images/chart-square.png" alt="Exams image" />
+						<a
+							href="#"
+							class="text-white font-semibold font-[Kumbh Sans] text-[14px]"
+							>Exams</a
+						>
+					</li>
+					<li
+						class="flex items-center gap-[16px] mt-[125px] py-[12px] pl-[16px]"
+					>
+						<img src="./images/chart-square.png" alt="Exams image" />
+						<a
+							href="#"
+							class="text-white font-semibold font-[Kumbh Sans] text-[14px]"
+							>Features</a
+						>
+						<img src="./images/new.png" alt="New image" />
+					</li>
+				</ul>
+			</div>
+			<div class="w-[79%] bg-white h-[100vh]">
+				<div class="bg-white px-[32px] py-[30px]">
+					<div class="flex items-center gap-[48px] justify-end">
+						<button class="cursor-pointer">
+							<img src="./images/notification.png" alt="Notification image" />
+						</button>
+						<button
+							class="log-out bg-[#509CDB] rounded-[8px] px-[35px] py-[12px] font-[Kumbh Sans] font-semibold text-[14px] text-white hover:opacity-[80%] duration-300 cursor-pointer"
+						>
+							Log out
+						</button>
+					</div>
+				</div>
+				<div class="flex items-center justify-between px-[32px] mb-[14px]">
+					<span class="font-[Kumbh Sans] font-medium text-[20px] text-[#4F4F4F]"
+						>Teachers</span
+					>
+					<button
+						onclick="handleAddBtnClick()"
+						class="font-[Kumbh Sans] font-semibold text-[14px] text-white py-[12px] px-[14px] bg-[#509CDB] rounded-[4px] cursor-pointer"
+					>
+						Add Teachers
+					</button>
+				</div>
+				<label
+					class="flex items-center gap-[16px] py-[16px] bg-[#fcfafa] pl-[16px] w-[1000px] ml-[32px]"
+				>
+					<svg
+						width="16"
+						height="17"
+						viewBox="0 0 16 17"
+						fill="none"
+						xmlns="http://www.w3.org/2000/svg"
+					>
+						<path
+							d="M11.7429 10.843C12.7112 9.52169 13.1449 7.88349 12.9572 6.25615C12.7695 4.62881 11.9743 3.13234 10.7307 2.06613C9.48701 0.999923 7.88665 0.442605 6.24973 0.505679C4.61282 0.568752 3.06008 1.24756 1.90217 2.40631C0.744249 3.56505 0.0665484 5.11828 0.00464653 6.75524C-0.0572553 8.39219 0.501207 9.99216 1.56831 11.235C2.6354 12.4779 4.13244 13.2721 5.75992 13.4586C7.38739 13.6451 9.02528 13.2102 10.3459 12.241H10.3449C10.3749 12.281 10.4069 12.319 10.4429 12.356L14.2929 16.206C14.4804 16.3936 14.7348 16.4991 15 16.4992C15.2653 16.4993 15.5198 16.394 15.7074 16.2065C15.895 16.019 16.0005 15.7646 16.0006 15.4994C16.0007 15.2341 15.8954 14.9796 15.7079 14.792L11.8579 10.942C11.8221 10.9058 11.7837 10.8724 11.7429 10.842V10.843ZM12.0009 6.999C12.0009 7.72127 11.8586 8.43647 11.5822 9.10376C11.3058 9.77105 10.9007 10.3774 10.39 10.8881C9.87926 11.3988 9.27295 11.8039 8.60566 12.0803C7.93837 12.3567 7.22317 12.499 6.5009 12.499C5.77863 12.499 5.06343 12.3567 4.39614 12.0803C3.72885 11.8039 3.12253 11.3988 2.61181 10.8881C2.10109 10.3774 1.69596 9.77105 1.41956 9.10376C1.14316 8.43647 1.0009 7.72127 1.0009 6.999C1.0009 5.54031 1.58036 4.14136 2.61181 3.10991C3.64326 2.07846 5.04221 1.499 6.5009 1.499C7.95959 1.499 9.35853 2.07846 10.39 3.10991C11.4214 4.14136 12.0009 5.54031 12.0009 6.999Z"
+							fill="#8A8A8A"
+						/>
+					</svg>
+					<input
+						name="searchInput"
+						autocomplete="off"
+						class="search-input outline-none w-full"
+						type="text"
+						placeholder="Search for a student by name or email"
+					/>
+				</label>
+				<div class="containers">
+					<table class="w-full mt-[64px]">
+						<thead class="table-heading"></thead>
+						<tbody class="teachers-table"></tbody>
+					</table>
+				</div>
+				<div
+					class="no-list hidden flex flex-col items-center justify-center pb-[85px] bg-[#FCFAFA] bg-[#fcfafa] pl-[16px] w-[1000px] ml-[32px] pt-[14px]"
+				>
+					<img
+						src="./images/koala.svg"
+						alt="Koala image"
+						class="w-[340px] h-[255px] mb-[9px]"
+					/>
+					<h2
+						class="text-[28px] text-[#4F4F4F] font-[Kumbh Sans] font-semibold mb-[4px]"
+					>
+						No Teachers at this time
+					</h2>
+					<p class="font-[Kumbh Sans] font-medium text-[14px] text-[#4F4F4F]">
+						Teachers will appear here after they enroll in your school.
+					</p>
+					<button
+						class="support py-[22px] flex items-center gap-[39px] bg-[#152259] px-[24px] rounded-[50px]"
+					>
+						<div class="flex items-center gap-[8px]">
+							<img src="./images/bx_support.png" alt="Support image" />
+							<span class="text-white">Support</span>
+						</div>
+						<img src="./images/chevron-down.png" alt="Arrow image" />
+					</button>
+				</div>
+			</div>
+		</div>
+		<div
+			id="wrapper"
+			class="modal-wrapper scale-0 duration-300 flex items-center justify-center fixed top-0 bottom-0 left-0 right-0 bg-[#00000097] backdrop-blur-[5px]"
+		>
+			<div class="modal-inner p-[20px] bg-white rounded-md"></div>
+		</div>
+		<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+		<script src="./js/password-list.js"></script>
+		<script src="./js/teachers.js"></script>
+	</body>
+</html>
